@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>جزئیات پروژه | امیرحسین</title>
+  <meta name="description" content="کیس‌استادی پروژه — پورتفولیو امیرحسین" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="motion">
+  <a class="skip" href="#main">رفتن به محتوا</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" aria-label="برند" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Amirhossein</span>
+      </a>
+
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <a href="index.html" data-nav="home">خانه</a>
+        <a href="projects.html" data-nav="projects">نمونه‌کارها</a>
+        <a href="about.html" data-nav="about">درباره</a>
+        <a href="contact.html" data-nav="contact">تماس</a>
+      </nav>
+
+      <div class="header-cta">
+        <button class="btn btn-ghost" id="btnTheme" type="button" aria-pressed="false" aria-label="تغییر تم">
+          <span class="btn-icon" aria-hidden="true"><i class="fa-solid fa-circle-half-stroke"></i></span>
+          تم
+        </button>
+        <button class="btn btn-ghost" id="btnMotion" type="button" aria-pressed="true" aria-label="تغییر انیمیشن">
+          <span class="btn-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+          حرکت
+        </button>
+        <button class="btn btn-ghost" id="btnCmd" type="button" aria-label="باز کردن فرمان (Ctrl+K)">
+          <span class="btn-icon" aria-hidden="true"><i class="fa-solid fa-terminal"></i></span>
+          فرمان
+        </button>
+        <a class="btn magnetic" href="contact.html">همکاری</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-label="هدر پروژه">
+      <div class="scene scene--small" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="ring ring--spin"></div>
+        <div class="gridlines"></div>
+        <div class="noise"></div>
+      </div>
+
+      <div class="container page-hero-inner">
+        <div class="project-hero" data-reveal>
+          <p class="eyebrow">Case Study</p>
+          <h1 class="page-title" id="projTitle">پروژه</h1>
+          <p class="lead" id="projDesc">توضیح کوتاه پروژه…</p>
+
+          <div class="project-meta" aria-label="متادیتای پروژه">
+            <div class="meta">
+              <span class="k">نقش</span>
+              <span class="v" id="projRole">Front-end</span>
+            </div>
+            <div class="meta">
+              <span class="k">زمان</span>
+              <span class="v" id="projTime">۲ هفته</span>
+            </div>
+            <div class="meta">
+              <span class="k">خروجی</span>
+              <span class="v" id="projOutput">Landing / UI</span>
+            </div>
+          </div>
+
+          <div class="project-actions">
+            <a class="btn magnetic" id="projLive" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> مشاهده دمو</a>
+            <a class="btn btn-ghost magnetic" id="projRepo" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ریپو</a>
+          </div>
+
+          <div class="chips" id="projTags" aria-label="تگ‌ها"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="استوری‌تلینگ">
+      <div class="container">
+        <div class="story" aria-label="استوری‌تلینگ">
+          <aside class="story-rail" aria-label="فهرست مراحل">
+            <div class="rail-card tilt" data-reveal>
+              <div class="rail-top">
+                <strong>مسیر</strong>
+                <span class="pill pill-soft" id="railPct">0%</span>
+              </div>
+              <ol class="rail-list" id="railList">
+                <li class="is-active" data-step="0">مسئله</li>
+                <li data-step="1">راه‌حل</li>
+                <li data-step="2">طراحی</li>
+                <li data-step="3">پیاده‌سازی</li>
+                <li data-step="4">نتیجه</li>
+              </ol>
+              <a class="btn btn-ghost btn-small magnetic" href="projects.html"><i class="fa-solid fa-arrow-right"></i> برگشت</a>
+            </div>
+          </aside>
+
+          <div class="story-content">
+            <article class="panel tilt" data-reveal data-story="0">
+              <h2>مسئله</h2>
+              <p class="muted" id="sProblem"></p>
+              <div class="callout">
+                <strong>هدف:</strong>
+                <span class="muted" id="sGoal"></span>
+              </div>
+            </article>
+
+            <article class="panel tilt" data-reveal data-story="1">
+              <h2>راه‌حل</h2>
+              <p class="muted" id="sSolution"></p>
+              <ul class="bullets">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Motion toggle + Reduced motion</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> معماری کامپوننتی</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> بهینه‌سازی رندر و سایه‌ها</li>
+              </ul>
+            </article>
+
+            <article class="panel tilt" data-reveal data-story="2">
+              <h2>طراحی</h2>
+              <p class="muted" id="sDesign"></p>
+
+              <div class="gallery" aria-label="گالری (دمو)">
+                <div class="shot" aria-label="شات ۱">
+                  <div class="shot-img shot-a" aria-hidden="true"></div>
+                  <div class="shot-cap">
+                    <strong>Hero</strong>
+                    <span class="muted">گرادیانت + عمق</span>
+                  </div>
+                </div>
+                <div class="shot" aria-label="شات ۲">
+                  <div class="shot-img shot-b" aria-hidden="true"></div>
+                  <div class="shot-cap">
+                    <strong>Cards</strong>
+                    <span class="muted">Glass + shadow</span>
+                  </div>
+                </div>
+                <div class="shot" aria-label="شات ۳">
+                  <div class="shot-img shot-c" aria-hidden="true"></div>
+                  <div class="shot-cap">
+                    <strong>CTA</strong>
+                    <span class="muted">تمرکز روی تبدیل</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel tilt" data-reveal data-story="3">
+              <h2>پیاده‌سازی</h2>
+              <p class="muted" id="sBuild"></p>
+
+              <div class="ba" aria-label="قبل و بعد">
+                <div class="ba-top">
+                  <strong>قبل / بعد</strong>
+                  <span class="muted">اسلایدر را حرکت بده</span>
+                </div>
+
+                <div class="ba-wrap" id="baWrap">
+                  <div class="ba-img ba-before" aria-label="قبل"></div>
+                  <div class="ba-after" aria-label="بعد" id="baAfter">
+                    <div class="ba-img ba-after-img" aria-hidden="true"></div>
+                  </div>
+                  <div class="ba-handle" id="baHandle" role="slider" tabindex="0" aria-label="اسلایدر قبل و بعد" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55">
+                    <div class="ba-line" aria-hidden="true"></div>
+                    <div class="ba-knob" aria-hidden="true"><i class="fa-solid fa-arrows-left-right"></i></div>
+                  </div>
+                </div>
+
+                <input class="ba-range" id="baRange" type="range" min="0" max="100" value="55" aria-label="کنترل قبل/بعد" />
+              </div>
+            </article>
+
+            <article class="panel tilt" data-reveal data-story="4">
+              <h2>نتیجه</h2>
+              <p class="muted" id="sResult"></p>
+              <div class="results">
+                <div class="res"><strong id="r1">+30%</strong><span class="muted">بهبود خوانایی (نمونه)</span></div>
+                <div class="res"><strong id="r2">-40%</strong><span class="muted">کاهش وزن UI (نمونه)</span></div>
+                <div class="res"><strong id="r3">A</strong><span class="muted">دسترس‌پذیری پایه</span></div>
+              </div>
+
+              <div class="project-next">
+                <a class="btn magnetic" href="projects.html"><i class="fa-solid fa-layer-group"></i> پروژه‌های دیگر</a>
+                <a class="btn btn-ghost magnetic" href="contact.html"><i class="fa-solid fa-envelope"></i> همکاری</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Command Palette -->
+  <div class="cmdk" id="cmdk" aria-hidden="true" role="dialog" aria-modal="true" aria-label="فرمان">
+    <div class="cmdk-backdrop" data-cmdk-close></div>
+    <div class="cmdk-dialog" role="document">
+      <div class="cmdk-top">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="cmdkInput" class="cmdk-input" type="text" autocomplete="off" placeholder="جستجو یا فرمان…" />
+        <span class="cmdk-kbd">ESC</span>
+      </div>
+      <div class="cmdk-list" id="cmdkList" aria-label="لیست فرمان‌ها"></div>
+      <div class="cmdk-hint muted">Enter برای اجرا — ↑↓ برای انتخاب</div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> <span class="muted">امیرحسین — پورتفولیو استاتیک</span></small>
+      <a class="to-top" href="#top">بازگشت به بالا</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نمونه‌کارها | امیرحسین</title>
+  <meta name="description" content="نمونه‌کارهای امیرحسین — برنامه‌نویس فرانت‌اند." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="motion">
+  <a class="skip" href="#main">رفتن به محتوا</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" aria-label="برند" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Amirhossein</span>
+      </a>
+
+      <nav class="nav" aria-label="ناوبری اصلی">
+        <a href="index.html" data-nav="home">خانه</a>
+        <a href="projects.html" data-nav="projects">نمونه‌کارها</a>
+        <a href="about.html" data-nav="about">درباره</a>
+        <a href="contact.html" data-nav="contact">تماس</a>
+      </nav>
+
+      <div class="header-cta">
+        <button class="btn btn-ghost" id="btnTheme" type="button" aria-pressed="false" aria-label="تغییر تم">
+          <span class="btn-icon" aria-hidden="true"><i class="fa-solid fa-circle-half-stroke"></i></span>
+          تم
+        </button>
+        <button class="btn btn-ghost" id="btnMotion" type="button" aria-pressed="true" aria-label="تغییر انیمیشن">
+          <span class="btn-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+          حرکت
+        </button>
+        <button class="btn btn-ghost" id="btnCmd" type="button" aria-label="باز کردن فرمان (Ctrl+K)">
+          <span class="btn-icon" aria-hidden="true"><i class="fa-solid fa-terminal"></i></span>
+          فرمان
+        </button>
+        <a class="btn magnetic" href="contact.html">همکاری</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-label="هدر صفحه">
+      <div class="scene scene--small" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="ring ring--spin"></div>
+        <div class="gridlines"></div>
+        <div class="noise"></div>
+      </div>
+      <div class="container page-hero-inner">
+        <div data-reveal>
+          <p class="eyebrow">Portfolio</p>
+          <h1 class="page-title">نمونه‌کارها</h1>
+          <p class="lead">روی هر پروژه کلیک کن تا وارد کیس‌استادی بشی.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2>پروژه‌ها</h2>
+          <p>فیلتر تگ‌ها + ورود به صفحه جزئیات.</p>
+        </div>
+
+        <div class="filters" aria-label="فیلتر تگ‌ها" data-reveal>
+          <button class="chip is-active" type="button" data-filter="all">همه</button>
+          <button class="chip" type="button" data-filter="Landing">Landing</button>
+          <button class="chip" type="button" data-filter="Dashboard">Dashboard</button>
+          <button class="chip" type="button" data-filter="Portfolio">Portfolio</button>
+          <button class="chip" type="button" data-filter="CSS">CSS</button>
+          <button class="chip" type="button" data-filter="JS">JS</button>
+        </div>
+
+        <div class="grid work-grid" id="workGrid" aria-label="لیست پروژه‌ها"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Command Palette -->
+  <div class="cmdk" id="cmdk" aria-hidden="true" role="dialog" aria-modal="true" aria-label="فرمان">
+    <div class="cmdk-backdrop" data-cmdk-close></div>
+    <div class="cmdk-dialog" role="document">
+      <div class="cmdk-top">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="cmdkInput" class="cmdk-input" type="text" autocomplete="off" placeholder="جستجو یا فرمان…" />
+        <span class="cmdk-kbd">ESC</span>
+      </div>
+      <div class="cmdk-list" id="cmdkList" aria-label="لیست فرمان‌ها"></div>
+      <div class="cmdk-hint muted">Enter برای اجرا — ↑↓ برای انتخاب</div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> <span class="muted">امیرحسین — پورتفولیو استاتیک</span></small>
+      <a class="to-top" href="#top">بازگشت به بالا</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
